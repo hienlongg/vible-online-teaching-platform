@@ -4,6 +4,9 @@
   "compatibility_date": "2025-07-15",
   "compatibility_flags": ["nodejs_compat"],
   "pages_build_output_dir": "dist",
+  "vars": {
+    "NUXT_JWT_SECRET_PREVIOUS": ""
+  },
   "r2_buckets": [
     {
       "binding": "R2_BUCKET",
